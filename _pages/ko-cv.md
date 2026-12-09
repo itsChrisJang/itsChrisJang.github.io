@@ -23,7 +23,7 @@ description: 장준환 (Chris) · 연구 관심 분야 및 엔지니어링 경�
 <div class="education-list">
 {% for item in site.data.education %}
 <div class="education-item">
-  <div class="education-heading"><strong>{{ item.school_ko }}</strong><span class="period">{{ item.period | replace: "Mar 2027 (expected)", "2027.03 (예정)" | replace: "Entered Sep 2025", "2025.09 입학" | replace: "Mar 2023 – Feb 2024", "2023.03 – 2024.02" | replace: "Mar 2024 – Jan 2026", "2024.03 – 2026.01" | replace: "Feb 2023 – Mar 2024", "2023.02 – 2024.03" | replace: "Sep 2022 – Oct 2022", "2022.09 – 2022.10" | replace: "Nov 2020 – Jul 2022", "2020.11 – 2022.07" | replace: "Present", "현재" }}</span></div>
+  <div class="education-heading"><strong>{{ item.school_ko }}</strong>{% if item.period %}<span class="period">{{ item.period | replace: "Mar 2027 (expected)", "2027.03 (예정)" | replace: "Entered Sep 2025", "2025.09 입학" | replace: "Mar 2023 – Feb 2024", "2023.03 – 2024.02" | replace: "Mar 2024 – Jan 2026", "2024.03 – 2026.01" | replace: "Feb 2023 – Mar 2024", "2023.02 – 2024.03" | replace: "Sep 2022 – Oct 2022", "2022.09 – 2022.10" | replace: "Nov 2020 – Jul 2022", "2020.11 – 2022.07" | replace: "Present", "현재" }}</span>{% endif %}</div>
   <div>{{ item.program_ko }}</div>
   <div class="education-detail">{% if item.url %}<a href="{{ item.url }}">{{ item.detail_ko }}</a>{% else %}{{ item.detail_ko }}{% endif %}</div>
 </div>

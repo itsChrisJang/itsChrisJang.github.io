@@ -39,7 +39,7 @@ I am interested in **digital twins, simulation, and optimization**—understandi
 <div class="education-list">
 {% for item in site.data.education %}
 <div class="education-item">
-  <div class="education-heading"><strong>{{ item.school }}</strong><span class="period">{{ item.period }}</span></div>
+  <div class="education-heading"><strong>{{ item.school }}</strong>{% if item.period %}<span class="period">{{ item.period }}</span>{% endif %}</div>
   <div>{{ item.program }}</div>
   <div class="education-detail">{% if item.url %}<a href="{{ item.url }}">{{ item.detail }}</a>{% else %}{{ item.detail }}{% endif %}</div>
 </div>
