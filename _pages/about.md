@@ -20,9 +20,12 @@ latest_posts:
 <div class="academic-hero">
 <div class="academic-hero-copy" markdown="1">
 
-<p class="academic-kicker">INCOMING GRADUATE STUDENT · MARCH 2027</p>
+<p class="academic-kicker">INDUSTRIAL AND SYSTEMS ENGINEERING · MARCH 2027</p>
 
-I’m **Junhwan (Chris) Jang**, preparing to begin graduate study at **Dongguk University** with [**Prof. Sojung Kim**](https://sites.google.com/site/sojungk8/) in the **Simulation-Based Optimization Laboratory**.
+I’m **Junhwan (Chris) Jang**, a software engineer interested in modeling complex systems.
+
+**Dongguk University · Graduate studies in Industrial and Systems Engineering · March 2027**  
+[**Prof. Sojung Kim**](https://sites.google.com/site/sojungk8/) · **Simulation-Based Optimization Laboratory**.
 
 I am interested in **digital twins, simulation, and optimization**—understanding how complex systems behave and using models to inform better decisions. My background is in software engineering, where I have built and operated production backend services and independent products.
 
@@ -41,7 +44,7 @@ I am interested in **digital twins, simulation, and optimization**—understandi
 <div class="education-item">
   <div class="education-heading"><strong>{{ item.school }}</strong>{% if item.period %}<span class="period">{{ item.period }}</span>{% endif %}</div>
   <div>{{ item.program }}</div>
-  <div class="education-detail"><span>{{ item.status }}</span>{% if item.detail %} · {% if item.url %}<a href="{{ item.url }}">{{ item.detail }}</a>{% else %}{{ item.detail }}{% endif %}{% endif %}</div>
+  <div class="education-detail">{% if item.status %}<span>{{ item.status }}</span>{% endif %}{% if item.detail %}{% if item.status %} · {% endif %}{% if item.url %}<a href="{{ item.url }}">{{ item.detail }}</a>{% else %}{{ item.detail }}{% endif %}{% endif %}</div>
 </div>
 {% endfor %}
 </div>
@@ -70,10 +73,10 @@ My intended research direction follows [Prof. Sojung Kim’s work](https://sites
 
 ## Research & Engineering Foundation
 
-### Upcoming Graduate Research
+### Graduate Research
 
 **Simulation-Based Optimization Laboratory · Dongguk University**  
-**Prof. Sojung Kim · Expected start: Mar 2027**
+**Prof. Sojung Kim · Mar 2027**
 
 My planned graduate research will focus on **digital twins, simulation, and optimization**, aligned with Prof. Sojung Kim’s research. I aim to build on my software engineering background to implement models, evaluate system behavior, and develop decision-support tools.
 

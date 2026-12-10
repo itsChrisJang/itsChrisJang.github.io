@@ -1,14 +1,11 @@
 - school: Dongguk University
-  program: Graduate studies
-  status: Incoming
-  period: 2027.03 (expected)
-  period_ko: 2027.03 (예정)
-  detail: "Prospective advisor: Prof. Sojung Kim · Simulation-Based Optimization Laboratory"
+  program: Graduate studies · Industrial and Systems Engineering
+  period: "2027.03"
+  detail: "Prof. Sojung Kim · Simulation-Based Optimization Laboratory"
   url: https://sites.google.com/site/sojungk8/
   school_ko: 동국대학교
-  program_ko: 대학원 과정
-  status_ko: 입학 예정
-  detail_ko: "예정 지도교수: 김소정 교수 · 시뮬레이션 기반 최적화 연구실"
+  program_ko: 대학원 과정 · 산업시스템공학과
+  detail_ko: "김소정 교수 · 시뮬레이션 기반 최적화 연구실"
 - school: Hanyang University
   program: Master’s program · Computer Engineering
   status: Incomplete

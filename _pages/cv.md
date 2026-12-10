@@ -24,7 +24,7 @@ Seoul, South Korea
 <div class="education-item">
   <div class="education-heading"><strong>{{ item.school }}</strong>{% if item.period %}<span class="period">{{ item.period }}</span>{% endif %}</div>
   <div>{{ item.program }}</div>
-  <div class="education-detail"><span>{{ item.status }}</span>{% if item.detail %} · {% if item.url %}<a href="{{ item.url }}">{{ item.detail }}</a>{% else %}{{ item.detail }}{% endif %}{% endif %}</div>
+  <div class="education-detail">{% if item.status %}<span>{{ item.status }}</span>{% endif %}{% if item.detail %}{% if item.status %} · {% endif %}{% if item.url %}<a href="{{ item.url }}">{{ item.detail }}</a>{% else %}{{ item.detail }}{% endif %}{% endif %}</div>
 </div>
 {% endfor %}
 </div>
@@ -37,10 +37,10 @@ Intended research direction: modeling and evaluating complex systems to support 
 
 ## Research & Engineering Foundation
 
-### Upcoming Graduate Research
+### Graduate Research
 
 **Simulation-Based Optimization Laboratory · Dongguk University**  
-**Prof. Sojung Kim · Expected start: Mar 2027**
+**Prof. Sojung Kim · Mar 2027**
 
 My planned graduate research will focus on **digital twins, simulation, and optimization**, aligned with Prof. Sojung Kim’s research. I aim to build on my software engineering background to implement models, evaluate system behavior, and develop decision-support tools.
 

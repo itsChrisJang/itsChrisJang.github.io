@@ -2,7 +2,7 @@
 
 Priority: direct owner corrections, Figma resume, public GitHub profile.
 
-- Dongguk: expected March 2027, Professor Sojung Kim. Degree and department are not asserted.
+- Dongguk: expected March 2027, Professor Sojung Kim. Department confirmed by owner: Industrial and Systems Engineering. Specific degree is not asserted.
 - Hanyang: entered September 2025; owner says on register but not currently attending. Avoid currently enrolled / degree in progress.
 - Dongyang Mirae: advanced-major bachelor completion, March 2023–February 2024 (Figma).
 - TONYMOLY: March 2024–January 2026 (Figma and GitHub).

@@ -21,9 +21,12 @@ latest_posts:
 <div class="academic-hero">
 <div class="academic-hero-copy" markdown="1">
 
-<p class="academic-kicker">대학원 입학 예정 · 2027년 3월</p>
+<p class="academic-kicker">산업시스템공학과 · 2027년 3월</p>
 
-안녕하세요, **장준환 (Chris)**입니다. **2027년 3월 동국대학교 대학원 입학을 앞두고**, [**김소정 교수님**](https://sites.google.com/site/sojungk8/)의 **시뮬레이션 기반 최적화 연구실**에서 연구를 시작할 예정입니다.
+안녕하세요, 복잡한 시스템의 모델링에 관심이 있는 소프트웨어 엔지니어 **장준환 (Chris)**입니다.
+
+**동국대학교 대학원 · 산업시스템공학과 · 2027년 3월**  
+[**김소정 교수님**](https://sites.google.com/site/sojungk8/) · **시뮬레이션 기반 최적화 연구실**
 
 **디지털 트윈, 시뮬레이션, 최적화**를 통해 복잡한 시스템을 이해하고 더 나은 의사결정을 돕는 데 관심이 있습니다. 백엔드 서비스와 제품을 개발·운영한 소프트웨어 엔지니어링 경험을 연구로 이어가고자 합니다.
 
@@ -42,7 +45,7 @@ latest_posts:
 <div class="education-item">
   <div class="education-heading"><strong>{{ item.school_ko }}</strong>{% if item.period %}<span class="period">{{ item.period_ko | default: item.period }}</span>{% endif %}</div>
   <div>{{ item.program_ko }}</div>
-  <div class="education-detail"><span>{{ item.status_ko }}</span>{% if item.detail_ko %} · {% if item.url %}<a href="{{ item.url }}">{{ item.detail_ko }}</a>{% else %}{{ item.detail_ko }}{% endif %}{% endif %}</div>
+  <div class="education-detail">{% if item.status_ko %}<span>{{ item.status_ko }}</span>{% endif %}{% if item.detail_ko %}{% if item.status_ko %} · {% endif %}{% if item.url %}<a href="{{ item.url }}">{{ item.detail_ko }}</a>{% else %}{{ item.detail_ko }}{% endif %}{% endif %}</div>
 </div>
 {% endfor %}
 </div>
@@ -71,10 +74,10 @@ latest_posts:
 
 ## 연구 및 엔지니어링 기반
 
-### 앞으로의 대학원 연구
+### 대학원 연구
 
 **동국대학교 · 시뮬레이션 기반 최적화 연구실**  
-**김소정 교수 · 2027년 3월 시작 예정**
+**김소정 교수 · 2027년 3월**
 
 김소정 교수님의 연구 방향에 맞춰 **디지털 트윈, 시뮬레이션, 최적화**를 중심으로 연구할 계획입니다. 소프트웨어 개발 경험을 바탕으로 모델을 구현하고 시스템 동작을 평가하며 의사결정 지원 도구를 개발하고자 합니다.
 

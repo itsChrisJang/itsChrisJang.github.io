@@ -25,7 +25,7 @@ description: 장준환 (Chris) · 연구 관심 분야 및 엔지니어링 경�
 <div class="education-item">
   <div class="education-heading"><strong>{{ item.school_ko }}</strong>{% if item.period %}<span class="period">{{ item.period_ko | default: item.period }}</span>{% endif %}</div>
   <div>{{ item.program_ko }}</div>
-  <div class="education-detail"><span>{{ item.status_ko }}</span>{% if item.detail_ko %} · {% if item.url %}<a href="{{ item.url }}">{{ item.detail_ko }}</a>{% else %}{{ item.detail_ko }}{% endif %}{% endif %}</div>
+  <div class="education-detail">{% if item.status_ko %}<span>{{ item.status_ko }}</span>{% endif %}{% if item.detail_ko %}{% if item.status_ko %} · {% endif %}{% if item.url %}<a href="{{ item.url }}">{{ item.detail_ko }}</a>{% else %}{{ item.detail_ko }}{% endif %}{% endif %}</div>
 </div>
 {% endfor %}
 </div>
@@ -38,10 +38,10 @@ description: 장준환 (Chris) · 연구 관심 분야 및 엔지니어링 경�
 
 ## 연구 및 엔지니어링 기반
 
-### 앞으로의 대학원 연구
+### 대학원 연구
 
 **동국대학교 · 시뮬레이션 기반 최적화 연구실**  
-**김소정 교수 · 2027년 3월 시작 예정**
+**김소정 교수 · 2027년 3월**
 
 김소정 교수님의 연구 방향에 맞춰 **디지털 트윈, 시뮬레이션, 최적화**를 중심으로 연구할 계획입니다. 소프트웨어 개발 경험을 바탕으로 모델을 구현하고 시스템 동작을 평가하며 의사결정 지원 도구를 개발하고자 합니다.
 
