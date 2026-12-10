@@ -24,7 +24,7 @@ latest_posts:
 
 I’m **Junhwan (Chris) Jang**, a software engineer interested in modeling complex systems.
 
-**Dongguk University · Graduate studies in Industrial and Systems Engineering · March 2027**  
+**Dongguk University · Master’s program · Industrial and Systems Engineering · March 2027**  
 [**Prof. Sojung Kim**](https://sites.google.com/site/sojungk8/) · **Simulation-Based Optimization Laboratory**.
 
 I am interested in **digital twins, simulation, and optimization**—understanding how complex systems behave and using models to inform better decisions. My background is in software engineering, where I have built and operated production backend services and independent products.
