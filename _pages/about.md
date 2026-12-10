@@ -41,7 +41,7 @@ I am interested in **digital twins, simulation, and optimization**—understandi
 <div class="education-item">
   <div class="education-heading"><strong>{{ item.school }}</strong>{% if item.period %}<span class="period">{{ item.period }}</span>{% endif %}</div>
   <div>{{ item.program }}</div>
-  <div class="education-detail">{% if item.url %}<a href="{{ item.url }}">{{ item.detail }}</a>{% else %}{{ item.detail }}{% endif %}</div>
+  <div class="education-detail"><span>{{ item.status }}</span>{% if item.detail %} · {% if item.url %}<a href="{{ item.url }}">{{ item.detail }}</a>{% else %}{{ item.detail }}{% endif %}{% endif %}</div>
 </div>
 {% endfor %}
 </div>
