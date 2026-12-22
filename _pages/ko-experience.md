@@ -13,7 +13,7 @@ description: 백엔드 개발 경력과 멘토링 활동
 
 <div class="page-tools"><span class="page-label">장준환</span><nav class="language-switch" aria-label="언어 선택"><a href="/experience/" lang="en" hreflang="en">EN</a><a href="/ko/experience/" lang="ko" hreflang="ko" aria-current="page">한국어</a></nav></div>
 
-온라인 쇼핑몰과 메시징 플랫폼, 배송 서비스의 백엔드를 개발했습니다.
+온라인 쇼핑몰과 CRM 플랫폼, 배송 서비스의 백엔드를 개발했습니다.
 
 {% for item in site.data.career %}
 ## {{ item.company_ko }}

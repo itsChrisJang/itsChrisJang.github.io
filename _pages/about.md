@@ -22,7 +22,7 @@ latest_posts:
 
 I’ll begin my master’s in Industrial and Systems Engineering at **Dongguk University** in March 2027. I plan to study digital twins and simulation-based optimization in [Prof. Sojung Kim’s lab](https://sites.google.com/site/sojungk8/).
 
-I previously built backend services for e-commerce and messaging platforms.
+I previously built backend services for e-commerce and CRM platforms.
 
 <div class="academic-links"><a href="/cv/">Curriculum Vitae ↗</a><a href="/publications/">Publications ↗</a><a href="https://github.com/itsChrisJang">GitHub ↗</a></div>
 

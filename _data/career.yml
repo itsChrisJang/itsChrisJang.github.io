@@ -19,21 +19,21 @@
     - API 호출 횟수를 제한하고 새로 등록된 리뷰만 자동으로 수집하도록 했습니다.
 - company: Blumn AI
   period: Feb 2023 – Mar 2024
-  role: Backend Engineering
-  summary: Messaging and chatbot platforms, webhook processing, and reactive services.
+  role: Backend Engineering · CRM Platform Team
+  summary: Kakao FriendTalk campaigns and Cafe24 data integration.
   details:
-    - Implemented a webhook receiver and event-processing services for Cafe24 integrations.
-    - Built reactive data collection workflows using Spring WebFlux and Akka.
-    - Worked with Kafka-based messaging to coordinate data collection tasks.
-    - Designed APIs and MySQL schemas for personalized messaging and reporting.
+    - Built backend services for Kakao FriendTalk campaigns using the Cafe24 API.
+    - Separated webhook ingestion from event processing to keep audience data up to date in real time.
+    - Built a high-volume Cafe24 data pipeline with Spring WebFlux and Akka, using Kafka to distribute collection tasks.
+    - Designed the MySQL schema and implemented APIs for a campaign performance dashboard.
   company_ko: 블룸에이아이
-  role_ko: 백엔드 개발
-  summary_ko: 메시징·챗봇 서비스 개발 및 쇼핑몰 데이터 연동
+  role_ko: 백엔드 개발 · CRM 플랫폼팀
+  summary_ko: 카카오 친구톡 캠페인 개발 및 카페24 데이터 연동
   details_ko:
-    - 카페24에서 웹훅으로 보낸 이벤트를 수신하고 처리하는 서비스를 개발했습니다.
-    - Spring WebFlux와 Akka를 사용해 데이터를 비동기 방식으로 수집했습니다.
-    - Kafka 메시지로 데이터 수집 작업을 분배했습니다.
-    - 맞춤형 메시지 발송과 통계 조회에 필요한 API와 MySQL 테이블을 설계했습니다.
+    - 카페24 API를 연동해 카카오 친구톡 캠페인 기능을 개발했습니다.
+    - 웹훅 수신 서버와 이벤트 처리 서버를 분리해 발송 대상 선정에 필요한 데이터를 실시간으로 갱신했습니다.
+    - Spring WebFlux와 Akka로 카페24 데이터를 대량 수집하고 Kafka로 수집 작업을 분배했습니다.
+    - 발송 성과 대시보드의 MySQL 스키마를 설계하고 조회 API를 개발했습니다.
 - company: Mesh Korea (Vroong)
   period: Sep 2022 – Oct 2022
   role: Backend Engineering

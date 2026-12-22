@@ -23,7 +23,7 @@ latest_posts:
 
 2027년 3월 **동국대학교 산업시스템공학과**에서 석사과정을 시작합니다. [김소정 교수님의 연구실](https://sites.google.com/site/sojungk8/)에서 디지털 트윈과 시뮬레이션 기반 최적화를 연구할 계획입니다.
 
-이전에는 온라인 쇼핑몰과 메시징 서비스의 백엔드를 개발했습니다.
+이전에는 온라인 쇼핑몰과 CRM 서비스의 백엔드를 개발했습니다.
 
 <div class="academic-links"><a href="/ko/cv/">이력서 ↗</a><a href="/ko/publications/">논문 ↗</a><a href="https://github.com/itsChrisJang">GitHub ↗</a></div>
 

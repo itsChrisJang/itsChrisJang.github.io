@@ -12,7 +12,7 @@ description: Production systems, performance evaluation, and engineering mentors
 
 <div class="page-tools"><span aria-hidden="true"></span><nav class="language-switch" aria-label="Language"><a href="/experience/" lang="en" hreflang="en" aria-current="page">EN</a><a href="/ko/experience/" lang="ko" hreflang="ko">한국어</a></nav></div>
 
-I built backend services for online stores, messaging platforms, and delivery networks.
+I built backend services for online stores, CRM platforms, and delivery networks.
 
 {% for item in site.data.career %}
 ## {{ item.company }}
