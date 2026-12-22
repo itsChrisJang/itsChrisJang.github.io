@@ -20,9 +20,11 @@ latest_posts:
 <div class="academic-hero">
 <div class="academic-hero-copy" markdown="1">
 
-I’ll begin my master’s in Industrial and Systems Engineering at **Dongguk University** in March 2027. I plan to study digital twins and simulation-based optimization in [Prof. Sojung Kim’s lab](https://sites.google.com/site/sojungk8/).
+**If order volume doubled, where would the first bottleneck appear?**
 
-I previously built backend services for e-commerce and CRM platforms.
+I want to use digital twins and simulation to test how changes in staffing and equipment could prevent delays. In March 2027, I’ll begin my master’s in Industrial and Systems Engineering at **Dongguk University** in [Prof. Sojung Kim’s lab](https://sites.google.com/site/sojungk8/).
+
+As a backend engineer, I cut average response time by **27%** on an e-commerce site using Redis caching.
 
 <div class="academic-links"><a href="/cv/">Curriculum Vitae ↗</a><a href="/publications/">Publications ↗</a><a href="https://github.com/itsChrisJang">GitHub ↗</a></div>
 
@@ -66,21 +68,21 @@ I previously built backend services for e-commerce and CRM platforms.
 
 ## Engineering Experience & Research Plans
 
-In industry, I measured API response times to locate bottlenecks. In graduate school, I want to use simulation to predict the effects of operational changes.
+I used API timing data and SQL execution plans to diagnose slow requests. In graduate school, I want to compare simulated wait times with observations from real operations.
 
 <details class="foundation-details" markdown="1">
-<summary>Software Engineering Foundation <span>Technical experience and research plans</span></summary>
+<summary>Engineering skills and research methods <span>View details</span></summary>
 
-| Capability                        | Foundation & development focus                                                              | Research application                                                                        |
-| --------------------------------- | ------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------- |
-| System implementation             | Java, Spring Boot, Spring WebFlux; service design and operation                             | Implementing system interfaces and the software infrastructure around simulation models     |
-| Event and state management        | Redis, Kafka, concurrency control, distributed locks                                        | Handling events and maintaining consistent system state in data-connected applications      |
-| Performance evaluation            | API profiling, SQL execution plans, indexing, caching                                       | Measuring runtime behavior, locating bottlenecks, and comparing implementation alternatives |
-| Experiment delivery               | Product planning, deployment, and operation                                                 | Turning models and decision-support ideas into usable software prototypes                   |
-| Simulation model implementation   | Planned lab development: agent-based models, discrete-event simulation, and system dynamics | Translating system assumptions into executable models                                       |
-| Digital-twin data integration     | Planned lab development: connecting operational data with model state                       | Keeping virtual system representations aligned with observed behavior                       |
-| Optimization algorithms           | Planned lab development: simulation-based optimization and scenario search                  | Evaluating operational alternatives under constraints and uncertainty                       |
-| Research experiments & validation | Planned lab development: calibration, sensitivity analysis, and reproducible experiments    | Testing model credibility and comparing outcomes systematically                             |
+| Background | Area | Methods and tools |
+| --- | --- | --- |
+| Experience | Backend development | Building and operating APIs with Java, Spring Boot, and Spring WebFlux |
+| Experience | Event processing | Kafka for event streams and Redis distributed locks to prevent duplicate processing |
+| Experience | Performance | API profiling, SQL execution plans, indexing, and caching |
+| Experience | Service operations | Planning, deploying, and maintaining production services |
+| Research plans | Simulation | Agent-based modeling, discrete-event simulation, and system dynamics |
+| Research plans | Digital twins | Updating models with operational data and comparing outputs with observations |
+| Research plans | Optimization | Testing staffing and equipment allocations under resource constraints |
+| Research plans | Model validation | Calibration, sensitivity analysis, and reproducible experiments |
 
 </details>
 
@@ -99,10 +101,10 @@ In industry, I measured API response times to locate bottlenecks. In graduate sc
 
 ## Talks & Writing
 
-**Data Consistency in High-Concurrency Events: A Redis Distributed Lock Case Study**  
+**[Data Consistency in High-Concurrency Events: A Redis Distributed Lock Case Study](https://www.youtube.com/watch?v=82dZiMYlQL0)**<br>
 SIPE 4th Conference · Aug 2, 2025
 
-Production lessons on race conditions, fair access, atomic operations, and the tradeoffs of lock-based designs.
+How I used Redis distributed locks to prevent duplicate wins when multiple requests arrived at once.
 
 [Talks, engineering articles & resources →](/writing/)
 

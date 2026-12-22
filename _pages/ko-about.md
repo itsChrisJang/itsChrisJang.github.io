@@ -21,9 +21,11 @@ latest_posts:
 <div class="academic-hero">
 <div class="academic-hero-copy" markdown="1">
 
-2027년 3월 **동국대학교 산업시스템공학과**에서 석사과정을 시작합니다. [김소정 교수님의 연구실](https://sites.google.com/site/sojungk8/)에서 디지털 트윈과 시뮬레이션 기반 최적화를 연구할 계획입니다.
+**주문이 두 배로 늘면 어디서부터 밀릴까요?**
 
-이전에는 온라인 쇼핑몰과 CRM 서비스의 백엔드를 개발했습니다.
+디지털 트윈과 시뮬레이션으로 병목을 예측하고, 인력과 설비를 어떻게 배치하면 지연을 줄일 수 있을지 연구하고 싶습니다. 2027년 3월 **동국대학교 산업시스템공학과** [김소정 교수님 연구실](https://sites.google.com/site/sojungk8/)에서 석사과정을 시작합니다.
+
+백엔드 개발자로 일하며 온라인 쇼핑몰에 Redis 캐시를 적용해 평균 응답 시간을 **27%** 줄였습니다.
 
 <div class="academic-links"><a href="/ko/cv/">이력서 ↗</a><a href="/ko/publications/">논문 ↗</a><a href="https://github.com/itsChrisJang">GitHub ↗</a></div>
 
@@ -48,9 +50,9 @@ latest_posts:
 <h2 id="research-interests">관심 연구 분야</h2>
 
 <div class="research-grid">
-<article class="research-card"><h3>디지털 트윈</h3><p>실제 운영 데이터를 바탕으로 가상 환경에서 현장의 변화를 재현합니다.</p></article>
-<article class="research-card"><h3>시뮬레이션</h3><p>수요가 달라지면 재고와 배송 시간이 어떻게 변하는지 모의실험으로 살펴봅니다.</p></article>
-<article class="research-card"><h3>최적화</h3><p>한정된 인력과 설비를 어떻게 배치해야 대기 시간을 줄일 수 있는지 분석합니다.</p></article>
+<article class="research-card"><h3>디지털 트윈</h3><p>실제 주문량과 재고 변화를 가상 모델에 반영합니다.</p></article>
+<article class="research-card"><h3>시뮬레이션</h3><p>주문량이 늘 때 재고와 배송 시간이 어떻게 달라지는지 실험합니다.</p></article>
+<article class="research-card"><h3>최적화</h3><p>같은 인력과 설비로 대기 시간을 줄이는 배치 방안을 찾습니다.</p></article>
 </div>
 
 <h2 id="publications">논문</h2>
@@ -67,7 +69,7 @@ latest_posts:
 
 ## 개발 경험과 연구 계획
 
-실무에서는 API 응답 시간을 측정해 병목을 찾았습니다. 대학원에서는 운영 방식을 바꾸기 전에 그 효과를 예측하는 방법을 공부하려 합니다.
+실무에서는 API 응답 시간과 SQL 실행 계획을 분석해 지연 원인을 찾았습니다. 대학원에서는 시뮬레이션으로 예측한 대기 시간이 실제 관측값과 얼마나 일치하는지 검증하고 싶습니다.
 
 <details class="foundation-details" markdown="1">
 <summary>주요 기술과 연구 방법 <span>실무 경험과 연구 계획 보기</span></summary>
@@ -75,7 +77,7 @@ latest_posts:
 | 구분      | 분야        | 주요 내용                                                                         |
 | --------- | ----------- | --------------------------------------------------------------------------------- |
 | 실무 경험 | 백엔드 개발 | Java, Spring Boot, Spring WebFlux로 API 설계 및 서비스 운영                       |
-| 실무 경험 | 동시성 제어 | Kafka로 이벤트 처리, Redis 분산 락으로 중복 처리 방지                             |
+| 실무 경험 | 이벤트 처리 | Kafka로 이벤트 처리, Redis 분산 락으로 중복 처리 방지                             |
 | 실무 경험 | 성능 개선   | API 응답 시간 측정, SQL 실행 계획 분석, 인덱스와 캐시 최적화                      |
 | 실무 경험 | 서비스 운영 | 제품 기획부터 배포와 운영까지 전 과정 참여                                        |
 | 연구 계획 | 시뮬레이션  | 에이전트 기반 모델링, 이산사건 시뮬레이션, 시스템 다이내믹스를 문제에 맞게 적용   |

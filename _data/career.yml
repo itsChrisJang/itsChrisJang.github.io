@@ -37,22 +37,24 @@
 - company: Mesh Korea (Vroong)
   period: Sep 2022 – Oct 2022
   role: Backend Engineering
-  summary: Backend development for delivery and fulfillment services.
+  summary: Automated inventory checks for a warehouse management system.
   details:
-    - Worked on delivery and fulfillment backend services.
+    - Used AWS Lambda to run a Spring Batch job that checked warehouse inventory on a schedule.
   company_ko: 메쉬코리아(부릉)
   role_ko: 백엔드 개발
-  summary_ko: 배송·풀필먼트 서비스 개발
+  summary_ko: 물류센터 재고 점검 자동화
   details_ko:
-    - 배송 및 풀필먼트 서비스의 백엔드 개발에 참여했습니다.
+    - AWS Lambda로 Spring Batch 작업을 주기적으로 실행해 물류센터 재고 점검을 자동화했습니다.
 - company: F1 Tech Systems
   period: Nov 2020 – Jul 2022
   role: Backend Engineering
-  summary: Systems integration and platform backend development.
+  summary: HR system migration and electronic approvals.
   details:
-    - Worked on systems integration and platform backend development.
+    - Migrated payroll, personnel, and benefits modules from ASP.NET to Java.
+    - Integrated electronic approvals into the HR system via a REST API.
   company_ko: 에프원테크시스템즈
   role_ko: 백엔드 개발
-  summary_ko: 시스템 통합 및 플랫폼 개발
+  summary_ko: 인사 시스템 이관 및 전자결재 연동
   details_ko:
-    - 시스템 통합 및 플랫폼 백엔드 개발을 담당했습니다.
+    - ASP.NET 기반 인사 시스템의 급여·인사·복리후생 기능을 Java로 이관했습니다.
+    - REST API를 연동해 인사 시스템 안에서 전자결재를 처리할 수 있도록 했습니다.

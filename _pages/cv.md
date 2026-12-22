@@ -37,18 +37,16 @@ I’m interested in using simulation to compare operating strategies for supply 
 
 ## Software Engineering Foundation & Research Plans
 
-| Capability                        | Foundation & development focus                                                              | Research application                                                                        |
-| --------------------------------- | ------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------- |
-| System implementation             | Java, Spring Boot, Spring WebFlux; service design and operation                             | Implementing system interfaces and the software infrastructure around simulation models     |
-| Event and state management        | Redis, Kafka, concurrency control, distributed locks                                        | Handling events and maintaining consistent system state in data-connected applications      |
-| Performance evaluation            | API profiling, SQL execution plans, indexing, caching                                       | Measuring runtime behavior, locating bottlenecks, and comparing implementation alternatives |
-| Experiment delivery               | Product planning, deployment, and operation                                                 | Turning models and decision-support ideas into usable software prototypes                   |
-| Simulation model implementation   | Planned lab development: agent-based models, discrete-event simulation, and system dynamics | Translating system assumptions into executable models                                       |
-| Digital-twin data integration     | Planned lab development: connecting operational data with model state                       | Keeping virtual system representations aligned with observed behavior                       |
-| Optimization algorithms           | Planned lab development: simulation-based optimization and scenario search                  | Evaluating operational alternatives under constraints and uncertainty                       |
-| Research experiments & validation | Planned lab development: calibration, sensitivity analysis, and reproducible experiments    | Testing model credibility and comparing outcomes systematically                             |
-
-The planned development areas above are priorities for graduate study with Prof. Sojung Kim, beginning in March 2027.
+| Background | Area | Methods and tools |
+| --- | --- | --- |
+| Experience | Backend development | Building and operating APIs with Java, Spring Boot, and Spring WebFlux |
+| Experience | Event processing | Kafka for event streams and Redis distributed locks to prevent duplicate processing |
+| Experience | Performance | API profiling, SQL execution plans, indexing, and caching |
+| Experience | Service operations | Planning, deploying, and maintaining production services |
+| Research plans | Simulation | Agent-based modeling, discrete-event simulation, and system dynamics |
+| Research plans | Digital twins | Updating models with operational data and comparing outputs with observations |
+| Research plans | Optimization | Testing staffing and equipment allocations under resource constraints |
+| Research plans | Model validation | Calibration, sensitivity analysis, and reproducible experiments |
 
 ## Professional Experience
 
@@ -75,7 +73,7 @@ The planned development areas above are priorities for graduate study with Prof.
 
 ## Presentation
 
-**Data Consistency in High-Concurrency Events: A Redis Distributed Lock Case Study**  
+**[Data Consistency in High-Concurrency Events: A Redis Distributed Lock Case Study](https://www.youtube.com/watch?v=82dZiMYlQL0)**<br>
 SIPE 4th Conference · Aug 2, 2025
 
 ## Certifications
