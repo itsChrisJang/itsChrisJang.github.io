@@ -10,7 +10,7 @@ description: Junhwan (Chris) Jang · Research interests and engineering experien
 <link rel="alternate" hreflang="ko" href="{{ site.url }}/ko/cv/">
 <link rel="stylesheet" href="{{ "/assets/css/academic.css" | relative_url }}?v=20261108-2">
 
-<div class="page-tools"><span class="page-label">RESEARCH & ENGINEERING</span><nav class="language-switch" aria-label="Language"><a href="/cv/" lang="en" hreflang="en" aria-current="page">EN</a><a href="/ko/cv/" lang="ko" hreflang="ko">한국어</a></nav></div>
+<div class="page-tools"><span aria-hidden="true"></span><nav class="language-switch" aria-label="Language"><a href="/cv/" lang="en" hreflang="en" aria-current="page">EN</a><a href="/ko/cv/" lang="ko" hreflang="ko">한국어</a></nav></div>
 
 [Email](mailto:qiiopasd1@gmail.com) · [GitHub](https://github.com/itsChrisJang) · [LinkedIn](https://www.linkedin.com/in/jun-hwan-jang-aa7567209/)  
 Seoul, South Korea
@@ -33,18 +33,9 @@ Seoul, South Korea
 
 Digital twins · Simulation-based optimization · Multi-paradigm simulation · Operations research
 
-Intended research direction: modeling and evaluating complex systems to support operational decisions, aligned with [Prof. Sojung Kim’s research](https://sites.google.com/site/sojungk8/).
+I’m interested in using simulation to compare operating strategies for supply chains, renewable energy systems, and smart farms.
 
-## Research & Engineering Foundation
-
-### Graduate Research
-
-**Simulation-Based Optimization Laboratory · Dongguk University**  
-**Prof. Sojung Kim · Mar 2027**
-
-My planned graduate research will focus on **digital twins, simulation, and optimization**, aligned with Prof. Sojung Kim’s research. I aim to build on my software engineering background to implement models, evaluate system behavior, and develop decision-support tools.
-
-### Software Engineering Foundation
+## Software Engineering Foundation & Research Plans
 
 | Capability                        | Foundation & development focus                                                              | Research application                                                                        |
 | --------------------------------- | ------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------- |

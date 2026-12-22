@@ -15,19 +15,14 @@ latest_posts:
 <link rel="alternate" hreflang="ko" href="{{ site.url }}/ko/">
 <link rel="stylesheet" href="{{ "/assets/css/academic.css" | relative_url }}?v=20261108-2">
 
-<div class="page-tools"><span class="page-label">RESEARCH & ENGINEERING</span><nav class="language-switch" aria-label="Language"><a href="/" lang="en" hreflang="en" aria-current="page">EN</a><a href="/ko/" lang="ko" hreflang="ko">한국어</a></nav></div>
+<div class="page-tools"><span aria-hidden="true"></span><nav class="language-switch" aria-label="Language"><a href="/" lang="en" hreflang="en" aria-current="page">EN</a><a href="/ko/" lang="ko" hreflang="ko">한국어</a></nav></div>
 
 <div class="academic-hero">
 <div class="academic-hero-copy" markdown="1">
 
-<p class="academic-kicker">INDUSTRIAL AND SYSTEMS ENGINEERING · MARCH 2027</p>
+I’ll begin my master’s in Industrial and Systems Engineering at **Dongguk University** in March 2027. I plan to study digital twins and simulation-based optimization in [Prof. Sojung Kim’s lab](https://sites.google.com/site/sojungk8/).
 
-I’m **Junhwan (Chris) Jang**, a software engineer interested in modeling complex systems.
-
-**Dongguk University · Master’s program · Industrial and Systems Engineering · March 2027**  
-[**Prof. Sojung Kim**](https://sites.google.com/site/sojungk8/) · **Simulation-Based Optimization Laboratory**.
-
-I am interested in **digital twins, simulation, and optimization**—understanding how complex systems behave and using models to inform better decisions. My background is in software engineering, where I have built and operated production backend services and independent products.
+I previously built backend services for e-commerce and messaging platforms.
 
 <div class="academic-links"><a href="/cv/">Curriculum Vitae ↗</a><a href="/publications/">Publications ↗</a><a href="https://github.com/itsChrisJang">GitHub ↗</a></div>
 
@@ -52,12 +47,10 @@ I am interested in **digital twins, simulation, and optimization**—understandi
 ## Research Interests
 
 <div class="research-grid">
-<article class="research-card"><span class="research-index">01 / MODEL</span><h3>Digital Twins</h3><p>Representing real-world systems to explore behavior, test scenarios, and support operational decisions.</p></article>
-<article class="research-card"><span class="research-index">02 / SIMULATE</span><h3>Simulation</h3><p>Agent-based modeling, discrete-event simulation, and system dynamics for complex interacting systems.</p></article>
-<article class="research-card"><span class="research-index">03 / OPTIMIZE</span><h3>Optimization</h3><p>Simulation-based optimization and operations research for evaluating alternatives under uncertainty.</p></article>
+<article class="research-card"><h3>Digital Twins</h3><p>Using operational data to keep a virtual model in sync with a physical system.</p></article>
+<article class="research-card"><h3>Simulation</h3><p>Testing how changes in demand affect inventory and delivery times.</p></article>
+<article class="research-card"><h3>Optimization</h3><p>Finding ways to allocate staff and equipment to reduce wait times.</p></article>
 </div>
-
-My intended research direction follows [Prof. Sojung Kim’s work](https://sites.google.com/site/sojungk8/) in digital twins, simulation, and optimization, with applications including supply chains, renewable energy, and smart farming systems.
 
 ## Publications
 
@@ -71,21 +64,12 @@ My intended research direction follows [Prof. Sojung Kim’s work](https://sites
 
 [View publication record →](/publications/)
 
-## Research & Engineering Foundation
+## Engineering Experience & Research Plans
 
-### Graduate Research
-
-**Simulation-Based Optimization Laboratory · Dongguk University**  
-**Prof. Sojung Kim · Mar 2027**
-
-My planned graduate research will focus on **digital twins, simulation, and optimization**, aligned with Prof. Sojung Kim’s research. I aim to build on my software engineering background to implement models, evaluate system behavior, and develop decision-support tools.
+In industry, I measured API response times to locate bottlenecks. In graduate school, I want to use simulation to predict the effects of operational changes.
 
 <details class="foundation-details" markdown="1">
-<summary>Software Engineering Foundation <span>Experience & planned research skills</span></summary>
-
-### Software Engineering Foundation
-
-I bring practical experience in building event-driven services, preserving data consistency, and evaluating performance. These skills form a software engineering foundation for my transition into simulation and optimization research.
+<summary>Software Engineering Foundation <span>Technical experience and research plans</span></summary>
 
 | Capability                        | Foundation & development focus                                                              | Research application                                                                        |
 | --------------------------------- | ------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------- |
@@ -97,8 +81,6 @@ I bring practical experience in building event-driven services, preserving data 
 | Digital-twin data integration     | Planned lab development: connecting operational data with model state                       | Keeping virtual system representations aligned with observed behavior                       |
 | Optimization algorithms           | Planned lab development: simulation-based optimization and scenario search                  | Evaluating operational alternatives under constraints and uncertainty                       |
 | Research experiments & validation | Planned lab development: calibration, sensitivity analysis, and reproducible experiments    | Testing model credibility and comparing outcomes systematically                             |
-
-The planned development areas above are priorities for graduate study with Prof. Sojung Kim, beginning in March 2027.
 
 </details>
 

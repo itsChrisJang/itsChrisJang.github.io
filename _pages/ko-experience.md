@@ -5,15 +5,15 @@ permalink: /ko/experience/
 lang: ko
 nav: false
 nav_order: 3
-description: 서비스 개발·운영, 성능 평가, 그리고 개발 멘토링.
+description: 백엔드 개발 경력과 멘토링 활동
 ---
 
 <link rel="alternate" hreflang="en" href="{{ site.url }}/experience/">
 <link rel="stylesheet" href="{{ "/assets/css/academic.css" | relative_url }}?v=20261108-2">
 
-<div class="page-tools"><span class="page-label">연구와 엔지니어링</span><nav class="language-switch" aria-label="언어 선택"><a href="/experience/" lang="en" hreflang="en">EN</a><a href="/ko/experience/" lang="ko" hreflang="ko" aria-current="page">한국어</a></nav></div>
+<div class="page-tools"><span class="page-label">장준환</span><nav class="language-switch" aria-label="언어 선택"><a href="/experience/" lang="en" hreflang="en">EN</a><a href="/ko/experience/" lang="ko" hreflang="ko" aria-current="page">한국어</a></nav></div>
 
-실무에서 안정적인 시스템 구현, 이벤트 기반 아키텍처, 성능 측정의 경험을 쌓았습니다. 이러한 엔지니어링 관점을 대학원의 시뮬레이션 및 최적화 연구로 이어가고자 합니다.
+온라인 쇼핑몰과 메시징 플랫폼, 배송 서비스의 백엔드를 개발했습니다.
 
 {% for item in site.data.career %}
 ## {{ item.company_ko }}
@@ -25,7 +25,7 @@ description: 서비스 개발·운영, 성능 평가, 그리고 개발 멘토링
 
 {% endfor %}
 
-## 멘토링 및 커뮤니티
+## 멘토링과 커뮤니티 활동
 
 <table>
 <thead><tr><th scope="col">활동</th><th scope="col">역할</th><th scope="col">기간</th></tr></thead>
@@ -40,4 +40,4 @@ description: 서비스 개발·운영, 성능 평가, 그리고 개발 멘토링
 <script data-goatcounter="{{ site.data.traffic.endpoint | escape }}/count" async src="https://gc.zgo.at/count.js"></script>
 {% endif %}
 
-<script src="{{ "/assets/js/site-language.js" | relative_url }}?v=20261108-2" defer></script>
+<script src="{{ "/assets/js/site-language.js" | relative_url }}?v=ko-copy-1" defer></script>

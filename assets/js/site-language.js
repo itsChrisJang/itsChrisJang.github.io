@@ -3,7 +3,7 @@
   const korean = location.pathname.startsWith("/ko/");
   document.documentElement.lang = korean ? "ko" : "en";
   if (!korean) return;
-  const labels = { "/": "소개", "/publications/": "논문", "/experience/": "경력", "/writing/": "발표 및 글", "/cv/": "이력서" };
+  const labels = { "/": "소개", "/publications/": "논문", "/experience/": "경력", "/writing/": "발표와 기술 글", "/cv/": "이력서" };
   document.querySelectorAll("header a, .navbar a").forEach((link) => {
     const url = new URL(link.href, location.href);
     if (url.origin !== location.origin || !(url.pathname in labels)) return;
@@ -19,5 +19,5 @@
     }
   });
   const contact = document.querySelector(".contact-note");
-  if (contact) contact.textContent = "협업 및 연구 관련 문의는 이메일로 연락해 주세요.";
+  if (contact) contact.textContent = "연구나 협업에 관해 궁금한 점은 이메일로 보내 주세요.";
 })();

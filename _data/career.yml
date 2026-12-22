@@ -10,13 +10,13 @@
     - Automated review collection workflows with rate limiting and incremental collection.
   company_ko: 토니모리
   role_ko: 백엔드 개발
-  summary_ko: 커머스 서비스, 캐싱, 동시성 제어 및 쿼리 최적화.
+  summary_ko: 공식몰 이벤트 개발 및 상품 조회 성능 개선
   details_ko:
-    - 프로모션 및 내부 시스템을 포함한 커머스 서비스를 개발하고 운영했습니다.
-    - 다중 계층 캐싱과 동기화를 구현하여 평균 응답 시간을 316.34ms에서 230.79ms로 단축했습니다.
-    - Redis Lettuce 분산 락을 적용해 프로모션 참여를 제어하고 데이터 정합성을 유지했습니다.
-    - SQL 실행 계획과 인덱스를 최적화하여 상품 상세 페이지 로딩 성능을 72% 개선했습니다.
-    - 호출량 제한과 증분 수집을 적용해 리뷰 수집을 자동화했습니다.
+    - 공식몰의 이벤트 기능과 사내 업무 시스템을 개발하고 운영했습니다.
+    - 여러 단계로 캐시를 구성하고 캐시 간 데이터를 동기화해 평균 응답 시간을 316.34ms에서 230.79ms로 단축했습니다.
+    - 이벤트 참여 요청이 동시에 들어와도 중복 처리되지 않도록 Redis 분산 락을 적용했습니다.
+    - SQL 실행 계획을 분석하고 인덱스를 조정해 상품 상세 페이지 로딩 성능을 72% 개선했습니다.
+    - API 호출 횟수를 제한하고 새로 등록된 리뷰만 자동으로 수집하도록 했습니다.
 - company: Blumn AI
   period: Feb 2023 – Mar 2024
   role: Backend Engineering
@@ -28,21 +28,21 @@
     - Designed APIs and MySQL schemas for personalized messaging and reporting.
   company_ko: 블룸에이아이
   role_ko: 백엔드 개발
-  summary_ko: 메시징·챗봇 플랫폼, 웹훅 처리 및 리액티브 서비스.
+  summary_ko: 메시징·챗봇 서비스 개발 및 쇼핑몰 데이터 연동
   details_ko:
-    - Cafe24 연동을 위한 웹훅 수신 및 이벤트 처리 서비스를 구현했습니다.
-    - Spring WebFlux와 Akka 기반의 리액티브 데이터 수집 흐름을 개발했습니다.
-    - Kafka 기반 메시징을 활용해 데이터 수집 작업을 조율했습니다.
-    - 개인화 메시징과 리포팅을 위한 API 및 MySQL 스키마를 설계했습니다.
+    - 카페24에서 웹훅으로 보낸 이벤트를 수신하고 처리하는 서비스를 개발했습니다.
+    - Spring WebFlux와 Akka를 사용해 데이터를 비동기 방식으로 수집했습니다.
+    - Kafka 메시지로 데이터 수집 작업을 분배했습니다.
+    - 맞춤형 메시지 발송과 통계 조회에 필요한 API와 MySQL 테이블을 설계했습니다.
 - company: Mesh Korea (Vroong)
   period: Sep 2022 – Oct 2022
   role: Backend Engineering
   summary: Backend development for delivery and fulfillment services.
   details:
     - Worked on delivery and fulfillment backend services.
-  company_ko: 메쉬코리아 (부릉)
+  company_ko: 메쉬코리아(부릉)
   role_ko: 백엔드 개발
-  summary_ko: 배송 및 풀필먼트 서비스 백엔드 개발.
+  summary_ko: 배송·풀필먼트 서비스 개발
   details_ko:
     - 배송 및 풀필먼트 서비스의 백엔드 개발에 참여했습니다.
 - company: F1 Tech Systems
@@ -53,6 +53,6 @@
     - Worked on systems integration and platform backend development.
   company_ko: 에프원테크시스템즈
   role_ko: 백엔드 개발
-  summary_ko: 시스템 통합 및 플랫폼 백엔드 개발.
+  summary_ko: 시스템 통합 및 플랫폼 개발
   details_ko:
     - 시스템 통합 및 플랫폼 백엔드 개발을 담당했습니다.
