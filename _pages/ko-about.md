@@ -21,9 +21,7 @@ latest_posts:
 <div class="academic-hero">
 <div class="academic-hero-copy" markdown="1">
 
-2027년 3월 **동국대학교 산업시스템공학과** 석사과정에 입학해 [김소정 교수님의 시뮬레이션 기반 최적화 연구실](https://sites.google.com/site/sojungk8/)에서 연구를 시작합니다.
-
-약 5년간 이커머스, CRM, 물류 분야에서 백엔드 개발자로 일했습니다. 대학원에서는 실제 운영 데이터를 바탕으로 산업 현장을 모델링하고, 운영 방식에 따라 성과가 어떻게 달라지는지 시뮬레이션으로 비교하고 싶습니다.
+산업 시스템의 모델링과 시뮬레이션 기반 최적화에 관심이 있습니다. 이커머스, CRM, 물류 분야에서 약 5년간 백엔드 개발자로 일했습니다.
 
 <div class="academic-links"><a href="/ko/cv/">이력서 ↗</a><a href="/ko/publications/">논문 ↗</a><a href="https://github.com/itsChrisJang">GitHub ↗</a></div>
 

@@ -20,9 +20,7 @@ latest_posts:
 <div class="academic-hero">
 <div class="academic-hero-copy" markdown="1">
 
-In March 2027, I’ll begin a master’s in Industrial and Systems Engineering at **Dongguk University**, where I’ll join [Prof. Sojung Kim’s Simulation-Based Optimization Laboratory](https://sites.google.com/site/sojungk8/).
-
-I spent about five years as a backend engineer in e-commerce, CRM, and logistics. I’m interested in using operational data to model industrial systems and simulate how different operating decisions affect performance.
+My interests include industrial systems modeling and simulation-based optimization. I spent about five years as a backend engineer in e-commerce, CRM, and logistics.
 
 <div class="academic-links"><a href="/cv/">Curriculum Vitae ↗</a><a href="/publications/">Publications ↗</a><a href="https://github.com/itsChrisJang">GitHub ↗</a></div>
 
