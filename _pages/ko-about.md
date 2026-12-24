@@ -21,7 +21,9 @@ latest_posts:
 <div class="academic-hero">
 <div class="academic-hero-copy" markdown="1">
 
-산업 시스템의 모델링과 시뮬레이션 기반 최적화에 관심이 있습니다. 이커머스, CRM, 물류 분야에서 약 5년간 백엔드 개발자로 일했습니다.
+약 5년간 백엔드 엔지니어로 일했습니다. 토니모리에서는 공식 온라인몰을, 블룸에이아이에서는 CRM 플랫폼을 개발했고, 부릉에서는 물류센터의 재고 점검을 자동화했습니다.
+
+관심 연구 분야는 시뮬레이션 기반 최적화입니다. 특히 물류 현장의 작업 흐름을 모델링하고, 작업 순서나 인력 배치를 바꿨을 때 어떤 차이가 생기는지 실제 적용 전에 비교하는 데 관심이 있습니다.
 
 <div class="academic-links"><a href="/ko/cv/">이력서 ↗</a><a href="/ko/publications/">논문 ↗</a><a href="https://github.com/itsChrisJang">GitHub ↗</a></div>
 
