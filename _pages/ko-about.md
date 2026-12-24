@@ -21,11 +21,9 @@ latest_posts:
 <div class="academic-hero">
 <div class="academic-hero-copy" markdown="1">
 
-**주문이 두 배로 늘면 어디서부터 밀릴까요?**
+2027년 3월 **동국대학교 산업시스템공학과** 석사과정에 입학해 [김소정 교수님의 시뮬레이션 기반 최적화 연구실](https://sites.google.com/site/sojungk8/)에서 연구를 시작합니다.
 
-디지털 트윈과 시뮬레이션으로 병목을 예측하고, 인력과 설비를 어떻게 배치하면 지연을 줄일 수 있을지 연구하고 싶습니다. 2027년 3월 **동국대학교 산업시스템공학과** [김소정 교수님 연구실](https://sites.google.com/site/sojungk8/)에서 석사과정을 시작합니다.
-
-백엔드 개발자로 일하며 온라인 쇼핑몰에 Redis 캐시를 적용해 평균 응답 시간을 **27%** 줄였습니다.
+약 5년간 이커머스, CRM, 물류 분야에서 백엔드 개발자로 일했습니다. 대학원에서는 실제 운영 데이터를 바탕으로 산업 현장을 모델링하고, 운영 방식에 따라 성과가 어떻게 달라지는지 시뮬레이션으로 비교하고 싶습니다.
 
 <div class="academic-links"><a href="/ko/cv/">이력서 ↗</a><a href="/ko/publications/">논문 ↗</a><a href="https://github.com/itsChrisJang">GitHub ↗</a></div>
 
@@ -68,8 +66,6 @@ latest_posts:
 [논문 목록 보기 →](/ko/publications/)
 
 ## 개발 경험과 연구 계획
-
-실무에서는 API 응답 시간과 SQL 실행 계획을 분석해 지연 원인을 찾았습니다. 대학원에서는 시뮬레이션으로 예측한 대기 시간이 실제 관측값과 얼마나 일치하는지 검증하고 싶습니다.
 
 <details class="foundation-details" markdown="1">
 <summary>주요 기술과 연구 방법 <span>실무 경험과 연구 계획 보기</span></summary>

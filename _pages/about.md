@@ -20,11 +20,9 @@ latest_posts:
 <div class="academic-hero">
 <div class="academic-hero-copy" markdown="1">
 
-**If order volume doubled, where would the first bottleneck appear?**
+In March 2027, I’ll begin a master’s in Industrial and Systems Engineering at **Dongguk University**, where I’ll join [Prof. Sojung Kim’s Simulation-Based Optimization Laboratory](https://sites.google.com/site/sojungk8/).
 
-I want to use digital twins and simulation to test how changes in staffing and equipment could prevent delays. In March 2027, I’ll begin my master’s in Industrial and Systems Engineering at **Dongguk University** in [Prof. Sojung Kim’s lab](https://sites.google.com/site/sojungk8/).
-
-As a backend engineer, I cut average response time by **27%** on an e-commerce site using Redis caching.
+I spent about five years as a backend engineer in e-commerce, CRM, and logistics. I’m interested in using operational data to model industrial systems and simulate how different operating decisions affect performance.
 
 <div class="academic-links"><a href="/cv/">Curriculum Vitae ↗</a><a href="/publications/">Publications ↗</a><a href="https://github.com/itsChrisJang">GitHub ↗</a></div>
 
@@ -68,21 +66,19 @@ As a backend engineer, I cut average response time by **27%** on an e-commerce s
 
 ## Engineering Experience & Research Plans
 
-I used API timing data and SQL execution plans to diagnose slow requests. In graduate school, I want to compare simulated wait times with observations from real operations.
-
 <details class="foundation-details" markdown="1">
 <summary>Engineering skills and research methods <span>View details</span></summary>
 
-| Background | Area | Methods and tools |
-| --- | --- | --- |
-| Experience | Backend development | Building and operating APIs with Java, Spring Boot, and Spring WebFlux |
-| Experience | Event processing | Kafka for event streams and Redis distributed locks to prevent duplicate processing |
-| Experience | Performance | API profiling, SQL execution plans, indexing, and caching |
-| Experience | Service operations | Planning, deploying, and maintaining production services |
-| Research plans | Simulation | Agent-based modeling, discrete-event simulation, and system dynamics |
-| Research plans | Digital twins | Updating models with operational data and comparing outputs with observations |
-| Research plans | Optimization | Testing staffing and equipment allocations under resource constraints |
-| Research plans | Model validation | Calibration, sensitivity analysis, and reproducible experiments |
+| Background     | Area                | Methods and tools                                                                   |
+| -------------- | ------------------- | ----------------------------------------------------------------------------------- |
+| Experience     | Backend development | Building and operating APIs with Java, Spring Boot, and Spring WebFlux              |
+| Experience     | Event processing    | Kafka for event streams and Redis distributed locks to prevent duplicate processing |
+| Experience     | Performance         | API profiling, SQL execution plans, indexing, and caching                           |
+| Experience     | Service operations  | Planning, deploying, and maintaining production services                            |
+| Research plans | Simulation          | Agent-based modeling, discrete-event simulation, and system dynamics                |
+| Research plans | Digital twins       | Updating models with operational data and comparing outputs with observations       |
+| Research plans | Optimization        | Testing staffing and equipment allocations under resource constraints               |
+| Research plans | Model validation    | Calibration, sensitivity analysis, and reproducible experiments                     |
 
 </details>
 
