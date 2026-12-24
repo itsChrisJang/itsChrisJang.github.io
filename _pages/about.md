@@ -20,9 +20,9 @@ latest_posts:
 <div class="academic-hero">
 <div class="academic-hero-copy" markdown="1">
 
-I spent about five years as a backend engineer, primarily building and running e-commerce and CRM services. Translating business rules into software made me curious about how those rules are chosen. That curiosity led me to industrial and systems engineering.
+I worked as a backend engineer for about five years, primarily building and maintaining e-commerce and CRM services. I chose industrial and systems engineering to build on that experience and study how organizations make operational decisions.
 
-My research interests center on decision-making under uncertainty. I’m particularly interested in using simulation to compare operating strategies for supply chains and renewable energy systems when demand or power generation is difficult to predict.
+My research interests center on simulation-based optimization for supply chains and renewable energy systems. I’m particularly interested in how different operating strategies perform when demand or power generation deviates from forecasts.
 
 <div class="academic-links"><a href="/cv/">Curriculum Vitae ↗</a><a href="/publications/">Publications ↗</a><a href="https://github.com/itsChrisJang">GitHub ↗</a></div>
 

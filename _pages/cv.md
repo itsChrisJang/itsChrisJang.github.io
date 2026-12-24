@@ -17,7 +17,7 @@ Seoul, South Korea
 
 <button class="print-cv" type="button" onclick="window.print()">Print / Save as PDF</button>
 
-Backend engineer with about five years of experience building and operating e-commerce, CRM, and logistics services. Research interests include digital twins and simulation-based optimization.
+Backend engineer with about five years of experience developing and maintaining systems for e-commerce, CRM, and logistics. Research interests include digital twins and simulation-based optimization.
 
 ## Education
 
@@ -39,16 +39,16 @@ I’m interested in using simulation to compare operating strategies for supply 
 
 ## Software Engineering Foundation & Research Plans
 
-| Background | Area | Methods and tools |
-| --- | --- | --- |
-| Experience | Backend development | Building and operating APIs with Java, Spring Boot, and Spring WebFlux |
-| Experience | Event processing | Kafka for event streams and Redis distributed locks to prevent duplicate processing |
-| Experience | Performance | API profiling, SQL execution plans, indexing, and caching |
-| Experience | Service operations | Planning, deploying, and maintaining production services |
-| Research plans | Simulation | Agent-based modeling, discrete-event simulation, and system dynamics |
-| Research plans | Digital twins | Updating models with operational data and comparing outputs with observations |
-| Research plans | Optimization | Testing staffing and equipment allocations under resource constraints |
-| Research plans | Model validation | Calibration, sensitivity analysis, and reproducible experiments |
+| Background     | Area                | Methods and tools                                                                   |
+| -------------- | ------------------- | ----------------------------------------------------------------------------------- |
+| Experience     | Backend development | Building and operating APIs with Java, Spring Boot, and Spring WebFlux              |
+| Experience     | Event processing    | Kafka for event streams and Redis distributed locks to prevent duplicate processing |
+| Experience     | Performance         | API profiling, SQL execution plans, indexing, and caching                           |
+| Experience     | Service operations  | Planning, deploying, and maintaining production services                            |
+| Research plans | Simulation          | Agent-based modeling, discrete-event simulation, and system dynamics                |
+| Research plans | Digital twins       | Updating models with operational data and comparing outputs with observations       |
+| Research plans | Optimization        | Testing staffing and equipment allocations under resource constraints               |
+| Research plans | Model validation    | Calibration, sensitivity analysis, and reproducible experiments                     |
 
 ## Professional Experience
 
