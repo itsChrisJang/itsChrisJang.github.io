@@ -17,6 +17,8 @@ Seoul, South Korea
 
 <button class="print-cv" type="button" onclick="window.print()">Print / Save as PDF</button>
 
+Backend engineer with about five years of experience building and operating e-commerce, CRM, and logistics services. Research interests include digital twins and simulation-based optimization.
+
 ## Education
 
 <div class="education-list">
